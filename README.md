@@ -1,17 +1,23 @@
-# my_courses_notebook
+# My Courses Notebook
 
-A new Flutter project.
+A Flutter app for university students to keep a personal notebook for each course.
 
-## Getting Started
+## Team
 
-This project is a starting point for a Flutter application.
+- Ahmad Darabee
+- Daila Tqatqa
 
-A few resources to get you started if this is your first Flutter project:
+## Phase 1
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Login with a fixed demo account (`student@test.com` / `1234`)
+- Add, edit and delete courses
+- Add, edit and delete notes in each course, with search, type filter and bookmarks
+- Important dates view for notes with an event date
+- Data is stored locally in memory
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run
+
+```
+flutter pub get
+flutter run
+```
